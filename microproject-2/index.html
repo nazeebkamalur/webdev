@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Weather App</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+<div class="container">
+<a class="navbar-brand" href="#">🌤 Weather App</a>
+<button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav"><span class="navbar-toggler-icon"></span></button>
+<div class="collapse navbar-collapse" id="nav">
+<form class="ms-auto w-100 w-lg-50" onsubmit="return false;">
+<div class="input-group">
+<input id="cityInput" class="form-control" placeholder="Search city">
+<button id="searchBtn" class="btn btn-success">Search</button>
+</div>
+</form>
+</div>
+</div>
+</nav>
+<div class="container py-4">
+<h1 id="cityName" class="text-center mb-4">Weather Report</h1>
+<div class="row g-4">
+<div class="col-12 col-md-6 col-lg-4"><div class="card h-100 text-center"><div class="card-header">Current</div><div class="card-body"><h2><span id="temp">--</span>°C</h2></div></div></div>
+<div class="col-12 col-md-6 col-lg-4"><div class="card h-100 text-center"><div class="card-header">Minimum</div><div class="card-body"><h2><span id="minTemp">--</span>°C</h2></div></div></div>
+<div class="col-12 col-lg-4"><div class="card h-100 text-center"><div class="card-header">Maximum</div><div class="card-body"><h2><span id="maxTemp">--</span>°C</h2></div></div></div>
+</div>
+<div class="row mt-4">
+<div class="col-12"><div class="card"><div class="card-header">Weather Details</div><div class="card-body">
+<div class="row"><div class="col-6"><strong>Humidity:</strong> <span id="humidity">--</span>%</div><div class="col-6"><strong>Condition:</strong> <span id="condition">--</span></div></div>
+</div></div></div></div>
+<h2 class="mt-5">Recently Viewed</h2>
+<div class="table-responsive">
+<table class="table table-striped table-hover text-center">
+<thead class="table-dark"><tr><th>City</th><th>Current</th><th>Max</th><th>Min</th><th>Humidity</th><th>Condition</th></tr></thead>
+<tbody id="historyTable"></tbody>
+</table>
+</div>
+</div>
+<script src="script.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body></html>

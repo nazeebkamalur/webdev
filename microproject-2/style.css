@@ -1,0 +1,411 @@
+/* ===== Google Font ===== */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+/* ===== Global ===== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+
+    min-height:100vh;
+
+    background:linear-gradient(-45deg,
+    #0f2027,
+    #203a43,
+    #2c5364,
+    #1f1c2c);
+
+    background-size:400% 400%;
+
+    animation:bgAnimation 15s ease infinite;
+
+    overflow-x:hidden;
+
+    color:white;
+
+}
+
+/* Animated Background */
+
+@keyframes bgAnimation{
+
+0%{
+
+background-position:0% 50%;
+
+}
+
+50%{
+
+background-position:100% 50%;
+
+}
+
+100%{
+
+background-position:0% 50%;
+
+}
+
+}
+
+/* ===== Navbar ===== */
+
+.navbar{
+
+background:rgba(255,255,255,.08)!important;
+
+backdrop-filter:blur(20px);
+
+border-bottom:1px solid rgba(255,255,255,.15);
+
+}
+
+.navbar-brand{
+
+font-size:32px;
+
+font-weight:700;
+
+letter-spacing:1px;
+
+}
+
+/* ===== Search Bar ===== */
+
+.input-group{
+
+margin-top:10px;
+
+}
+
+#cityInput{
+
+background:rgba(255,255,255,.12);
+
+border:none;
+
+border-radius:50px 0 0 50px;
+
+color:white;
+
+padding:15px;
+
+font-size:18px;
+
+}
+
+#cityInput::placeholder{
+
+color:#ddd;
+
+}
+
+#cityInput:focus{
+
+box-shadow:none;
+
+background:rgba(255,255,255,.18);
+
+color:white;
+
+}
+
+#searchBtn{
+
+background:#00b4ff;
+
+border:none;
+
+border-radius:0 50px 50px 0;
+
+font-weight:bold;
+
+padding:0 30px;
+
+transition:.3s;
+
+}
+
+#searchBtn:hover{
+
+background:#0090d0;
+
+transform:scale(1.05);
+
+}
+
+/* ===== Heading ===== */
+
+#cityName{
+
+margin:40px 0;
+
+font-size:3rem;
+
+font-weight:700;
+
+text-align:center;
+
+text-shadow:0 0 25px rgba(255,255,255,.3);
+
+}
+
+/* ===== Cards ===== */
+
+.card{
+
+background:rgba(255,255,255,.12);
+
+backdrop-filter:blur(18px);
+
+border:1px solid rgba(255,255,255,.15);
+
+border-radius:25px;
+
+box-shadow:
+
+0 8px 32px rgba(0,0,0,.35);
+
+transition:.4s;
+
+color:white;
+
+height:100%;
+
+}
+
+.card:hover{
+
+transform:translateY(-10px);
+
+box-shadow:
+
+0 15px 45px rgba(0,0,0,.5);
+
+}
+
+.card-header{
+
+background:transparent;
+
+border:none;
+
+font-size:22px;
+
+font-weight:600;
+
+padding-top:20px;
+
+}
+
+.card-body{
+
+padding:30px;
+
+}
+
+.card-body h2{
+
+font-size:65px;
+
+font-weight:700;
+
+}
+
+/* ===== Weather Details ===== */
+
+.weather-details{
+
+margin-top:35px;
+
+}
+
+.weather-details p{
+
+font-size:20px;
+
+margin-bottom:18px;
+
+}
+
+/* ===== Recently Viewed ===== */
+
+h2{
+
+margin-top:50px;
+
+margin-bottom:20px;
+
+font-weight:600;
+
+}
+
+/* ===== Table ===== */
+
+.table{
+
+background:rgba(255,255,255,.12);
+
+backdrop-filter:blur(18px);
+
+border-radius:20px;
+
+overflow:hidden;
+
+color:white;
+
+}
+
+.table thead{
+
+background:rgba(255,255,255,.18);
+
+}
+
+.table th{
+
+border:none;
+
+}
+
+.table td{
+
+border:none;
+
+}
+
+.table tbody tr{
+
+transition:.3s;
+
+}
+
+.table tbody tr:hover{
+
+background:rgba(255,255,255,.08);
+
+}
+
+/* ===== Floating Animation ===== */
+
+.card{
+
+animation:float 5s ease-in-out infinite;
+
+}
+
+@keyframes float{
+
+0%{
+
+transform:translateY(0);
+
+}
+
+50%{
+
+transform:translateY(-6px);
+
+}
+
+100%{
+
+transform:translateY(0);
+
+}
+
+}
+
+/* ===== Responsive ===== */
+
+@media(max-width:992px){
+
+#cityName{
+
+font-size:2.4rem;
+
+}
+
+.card-body h2{
+
+font-size:48px;
+
+}
+
+}
+
+@media(max-width:768px){
+
+.navbar-brand{
+
+font-size:24px;
+
+}
+
+#cityName{
+
+font-size:2rem;
+
+}
+
+.card{
+
+margin-bottom:20px;
+
+}
+
+.card-body h2{
+
+font-size:42px;
+
+}
+
+#cityInput{
+
+font-size:16px;
+
+padding:12px;
+
+}
+
+#searchBtn{
+
+padding:0 20px;
+
+}
+
+.table{
+
+font-size:14px;
+
+}
+
+}
+
+@media(max-width:576px){
+
+.card-body{
+
+padding:20px;
+
+}
+
+.card-body h2{
+
+font-size:36px;
+
+}
+
+#cityName{
+
+font-size:1.8rem;
+
+}
+
+}
